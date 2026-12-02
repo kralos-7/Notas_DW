@@ -1,0 +1,116 @@
+
+/* Fuente descargada de Google Fonts */
+@font-face {
+    font-family: "Fredoka";
+    src: url("../assets/fonts/Fredoka-VariableFont_wdth,wght.ttf")
+         format("truetype");
+    font-weight: 300 700;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Fredoka", sans-serif;
+    background: #fff1f5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    font-family: inherit;
+    cursor: url("../assets/img/cursor-gato.png") 4 4, pointer;
+}
+
+.contenedor {
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 8px 25px #d9a8b8;
+    width: 380px;
+    max-width: 95%;
+}
+
+h1 {
+    color: #e76f9a;
+    font-size: 42px;
+}
+
+.subtitulo {
+    color: #888;
+    margin-bottom: 25px;
+}
+
+.marcador {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 25px;
+}
+
+.jugador {
+    padding: 10px 20px;
+    border-radius: 12px;
+    color: #888;
+}
+
+.jugador span {
+    font-size: 30px;
+}
+
+.jugador.activo {
+    background: #ffe0eb;
+    color: #d94e83;
+}
+
+.tablero {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    
+    /* Cursor personalizado PNG */
+    cursor: url("../assets/img/cursor-gato.png") 4 4, auto;
+}
+
+.celda {
+    height: 90px;
+    border: none;
+    border-radius: 15px;
+    background: #ffeaf1;
+    font-size: 45px;
+    color: #e76f9a;
+    transition: 0.2s;
+}
+
+.celda:hover {
+    background: #ffd3e2;
+    transform: scale(1.04);
+}
+
+.celda.ganadora {
+    background: #b8f2d0;
+}
+
+h2 {
+    font-size: 20px;
+    margin: 25px 0;
+    color: #555;
+}
+
+.reiniciar {
+    background: #e76f9a;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 25px;
+    font-size: 16px;
+}
+
+.reiniciar:hover {
+    background: #ce4c7c;
+}
